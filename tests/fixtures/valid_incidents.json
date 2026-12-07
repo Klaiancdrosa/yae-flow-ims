@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1001,
+        "title": "Report generation timeout",
+        "description": "The daily sales report exceeds the configured execution timeout.",
+        "category": "application",
+        "severity": "medium",
+        "status": "open",
+        "source": "Reporting Service",
+        "created_at": "2026-12-05T13:20:00Z"
+    },
+    {
+        "id": 1002,
+        "title": "Primary database unavailable",
+        "description": "The ERP cannot connect to its primary database, preventing order processing.",
+        "category": "database",
+        "severity": "critical",
+        "status": "open",
+        "source": "ERP",
+        "created_at": "2026-12-05T14:30:00Z"
+    },
+    {
+        "id": 1003,
+        "title": "Notification delivery failure",
+        "description": "Nonessential email notifications are not being delivered.",
+        "category": "application",
+        "severity": "low",
+        "status": "open",
+        "source": "Notification Service",
+        "created_at": "2026-12-05T12:10:00Z"
+    },
+    {
+        "id": 1004,
+        "title": "API authentication failure",
+        "description": "Requests to the inventory API return HTTP 401, blocking inventory synchronization.",
+        "category": "integration",
+        "severity": "high",
+        "status": "in_progress",
+        "source": "Inventory API",
+        "created_at": "2026-12-05T13:00:00Z"
+    },
+    {
+        "id": 1005,
+        "title": "Payment service unavailable",
+        "description": "The payment service is returning HTTP 503 and transactions cannot be completed.",
+        "category": "integration",
+        "severity": "critical",
+        "status": "open",
+        "source": "Payment Gateway",
+        "created_at": "2026-12-05T12:45:00Z"
+    },
+    {
+        "id": 1006,
+        "title": "Slow database queries",
+        "description": "Customer search queries take longer than expected during normal operation.",
+        "category": "database",
+        "severity": "medium",
+        "status": "in_progress",
+        "source": "CRM",
+        "created_at": "2026-12-05T11:40:00Z"
+    },
+    {
+        "id": 1007,
+        "title": "Dashboard display error",
+        "description": "A secondary dashboard chart displays an incorrect date label.",
+        "category": "application",
+        "severity": "low",
+        "status": "closed",
+        "source": "Analytics Dashboard",
+        "created_at": "2026-12-05T09:15:00Z"
+    },
+    {
+        "id": 1008,
+        "title": "Failed backup job",
+        "description": "The scheduled database backup failed. The previous verified backup remains available.",
+        "category": "infrastructure",
+        "severity": "high",
+        "status": "open",
+        "source": "Backup Service",
+        "created_at": "2026-12-05T10:00:00Z"
+    },
+    {
+        "id": 1009,
+        "title": "Network gateway outage",
+        "description": "The internal network gateway became unavailable, interrupting access to essential services.",
+        "category": "network",
+        "severity": "critical",
+        "status": "resolved",
+        "source": "Network Monitoring",
+        "created_at": "2026-12-05T08:20:00Z"
+    },
+    {
+        "id": 1010,
+        "title": "Delayed order synchronization",
+        "description": "Orders are reaching the warehouse system with a delay of several minutes.",
+        "category": "integration",
+        "severity": "medium",
+        "status": "resolved",
+        "source": "Warehouse Integration",
+        "created_at": "2026-12-05T11:05:00Z"
+    },
+    {
+        "id": 1011,
+        "title": "Incorrect export filename",
+        "description": "Exported CSV files have an incorrect naming convention, but their contents are intact.",
+        "category": "application",
+        "severity": "low",
+        "status": "closed",
+        "source": "Export Service",
+        "created_at": "2026-12-05T09:50:00Z"
+    },
+    {
+        "id": 1012,
+        "title": "Server disk capacity warning",
+        "description": "The application server has reached 95 percent disk utilization and requires intervention.",
+        "category": "infrastructure",
+        "severity": "high",
+        "status": "in_progress",
+        "source": "Server Monitoring",
+        "created_at": "2026-12-05T12:25:00Z"
+    }
+]
