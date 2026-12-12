@@ -14,8 +14,9 @@ The project establishes the foundation for a future intelligent automation syste
 
 - Incident loading from JSON files.
 - Total incident counting.
-- Open incident counting.
-- Dynamic incident filtering by status.
+- Dynamic incident counting by status.
+- Incident filtering by status.
+- Combined incident analysis and statistics.
 - Modular Python architecture.
 - Command-line output.
 
@@ -49,7 +50,9 @@ python src/yae_flow/main.py
 
 - [x] JSON data loading
 - [x] Incident counting
-- [x] Incident filtering
+- [x] Incident filtering by status
+- [x] Dynamic incident counting
+- [ ] Formatted incident reporting
 - [ ] Data validation
 - [ ] Incident search
 - [ ] Priority sorting
