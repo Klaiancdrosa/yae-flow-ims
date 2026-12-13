@@ -17,6 +17,8 @@ The project establishes the foundation for a future intelligent automation syste
 - Dynamic incident counting by status.
 - Incident filtering by status.
 - Combined incident analysis and statistics.
+- Formatted incident summaries and detailed reports.
+- Graceful handling of empty incident results.
 - Modular Python architecture.
 - Command-line output.
 
@@ -52,7 +54,7 @@ python src/yae_flow/main.py
 - [x] Incident counting
 - [x] Incident filtering by status
 - [x] Dynamic incident counting
-- [ ] Formatted incident reporting
+- [x] Formatted incident reporting
 - [ ] Data validation
 - [ ] Incident search
 - [ ] Priority sorting
